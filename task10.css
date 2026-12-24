@@ -1,0 +1,118 @@
+body{
+    background-color:black;
+    
+
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    border: 2px solid white;
+    display: inline-block;
+}
+#box10{
+    position: relative;
+    top:314px;
+    background-image: url("./cutePanda.png");
+    background-size: 150px 150px;
+
+}
+#box11{
+    position: relative;
+    top:157px;
+    background-image: url("./cuteCat.png");
+    background-size: 150px 150px;
+    
+}
+#box12{
+    position: relative;
+    top:314px;
+    background-image: url("./cutePanda.png");
+    background-size: 150px 150px;
+
+}
+#box13{
+    position: relative;
+    top:157px;
+    background-image: url("./cuteCat.png");
+    background-size: 150px 150px;
+}
+#box14{
+    position: relative;
+    top:314px;
+    background-image: url("./cutePanda.png");
+    background-size: 150px 150px;
+
+}
+#box15{
+    position: relative;
+    top:157px;
+     background-image: url("./cuteCat.png");
+    background-size: 150px 150px;
+}
+#box16{
+    position: relative;
+    top:314px;
+    background-image: url("./cutePanda.png");
+    background-size: 150px 150px;
+
+}
+#box17{
+    position: relative;
+    top:157px;
+     background-image: url("./cuteCat.png");
+    background-size: 150px 150px;
+}
+#box18{
+    position: relative;
+    top:314px;
+    background-image: url("./cutePanda.png");
+    background-size: 150px 150px;
+
+}
+#box1{
+    position: relative;
+    top:157px;
+     background-image: url("./cuteFox.png");
+    background-size: 150px 150px;
+}
+#box3{
+    position: relative;
+    top:157px;
+     background-image: url("./cuteFox.png");
+    background-size: 150px 150px;
+}
+#box5{
+    position: relative;
+    top:157px;
+     background-image: url("./cuteFox.png");
+    background-size: 150px 150px;
+}
+#box7{
+    position: relative;
+    top:157px;
+     background-image: url("./cuteFox.png");
+    background-size: 150px 150px;
+}
+#box9{
+    position: relative;
+    top:157px;
+     background-image: url("./cuteFox.png");
+    background-size: 150px 150px;
+}
+#box2{
+    background-image: url("./teddy.png");
+    background-size: 150px 150px;
+}
+#box4{
+    background-image: url("./teddy.png");
+    background-size: 150px 150px;
+}
+#box6{
+    background-image: url("./teddy.png");
+    background-size: 150px 150px;
+}
+#box8{
+    background-image: url("./teddy.png");
+    background-size: 150px 150px;
+}
