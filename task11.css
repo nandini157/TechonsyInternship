@@ -1,0 +1,32 @@
+body{
+    background-image: url("./netfilxB.png") ;
+    background-color: black ; opacity: 0.5em;
+    background-size: cover;
+    display:inline-block;
+    
+
+}
+h1{
+    color:white;
+}
+h2{
+    color:white;
+    margin-top: 20px;
+}
+h3{
+    color:white;
+}
+p{
+    color:white;
+}
+button{
+    background-color:red;
+    border-color: red;
+    color:white;
+}
+select{
+    background-color:black;
+    color:white;
+    margin-left: 1350px;
+    margin-top: -10px;
+}
